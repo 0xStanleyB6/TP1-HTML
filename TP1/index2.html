@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tableaux HTML</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 5px;
+            text-align: center;
+        }
+
+        caption {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+<a id="haut" href="#bas">Bas de la page</a>
+
+<h1>Développement Web</h1>
+<h2>Les balises HTML</h2>
+<h3>Les listes</h3>
+<h3>Les formulaires</h3>
+
+<h2>Le langage PHP</h2>
+<h3>Les bases</h3>
+<p>Un paragraphe mis en forme</p>
+<p><b>L'équipe</b> du quinze de France</p>
+
+<p>Equation différentielle</p>
+<p>(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup></p>
+
+<p>Gestion des indices</p>
+<p>Soit la suite X<sub>n</sub></p>
+<p>H<sub>2</sub><sup>0</sup></p>
+
+<h1>Les langages</h1>
+<ol>
+    <li>C#</li>
+    <li>PHP</li>
+    <li>Java</li>
+</ol>
+
+<h1>Les clubs</h1>
+<ol start="13">
+    <li>Nantes</li>
+    <li>PSG</li>
+    <li>Saint-Étienne</li>
+</ol>
+
+<h1>Les fruits</h1>
+<ul>
+    <li>Pomme</li>
+    <li>Cerise</li>
+    <li>Orange</li>
+</ul>
+
+<hr>
+
+<p>Bienvenue sur le site de XV France</p>
+
+<hr>
+
+<p>Site dédié au rugby</p>
+
+<hr>
+
+<p>Lien hypertexte</p>
+
+
+<!-- Le contenu que vous souhaitez placer au bas de la page -->
+<div id="bas">
+    <p>Lien hypertexte</p>
+    <a href="http://www.microsoft.com/france/msteched?=tm2rS7VqED">Un beau séjour à Paris</a>
+    <hr>
+    <p>Les tableaux</p>
+    <table>
+        <caption>Liste des courses</caption>
+        <thead>
+        <tr>
+            <th>Produits</th>
+            <th>Prix</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Viande</td>
+            <td>34 &euro;</td>
+        </tr>
+        <tr>
+            <td>Légumes</td>
+            <td>20 &euro;</td>
+        </tr>
+        </tbody>
+        <tfoot>
+        <tr>
+            <td>Montant</td>
+            <td>54 &euro;</td>
+        </tr>
+        </tfoot>
+    </table>
+    <br>
+
+    <p>Autre tableau avec attributs rowspan et colspan</p>
+    <table>
+        <caption>Les oiseaux</caption>
+        <tr>
+            <th rowspan="2">Nom</th>
+            <th colspan="2">Caractéristiques</th>
+        </tr>
+        <tr>
+            <th>Couleur</th>
+            <th>Taille</th>
+        </tr>
+        <tr>
+            <td>Pie</td>
+            <td>Noir</td>
+            <td>20 cm</td>
+        </tr>
+        <tr>
+            <td>Vautour</td>
+            <td>Marron</td>
+            <td>150 cm</td>
+        </tr>
+    </table>
+    <br>
+</div>
+
+<!-- Lien vers le haut de la page -->
+<a  href="#haut">Haut de la page</a>
+<a href="index.html"> Première Page</a>
+</body>
+
+</html>
